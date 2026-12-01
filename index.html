@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Temporal, illustrated</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="styles/main.css" rel="stylesheet">
+</head>
+<body>
+<header id="header">
+<nav class="navbar">
+<div class="nav-left">
+<div class="dropdown">
+<button id="menuBtn" class="menu-btn" aria-haspopup="true" aria-expanded="false">☰ Chapters</button>
+<ul id="menu" class="menu" role="menu" hidden></ul>
+</div>
+<a class="brand" href="./">Temporal, illustrated — inspired by The Secret Lives of Data</a>
+</div>
+<div class="nav-right"><span id="frameIndex" class="frame-index"></span></div>
+</nav>
+</header>
+<main class="container">
+<div id="chart">
+<div id="chapterHead">
+<h1 id="chapterTitle"></h1>
+<p id="chapterIdea" class="idea"></p>
+</div>
+<div id="diagramWrap"><svg id="diagram" viewBox="0 0 720 340" role="img" aria-label="chapter diagram"></svg></div>
+<div id="narrative"></div>
+<div id="stepCaption" class="step-caption"></div>
+<div id="controls" class="controls">
+<button id="btnPrevChapter" class="btn" title="Previous chapter">|◀</button>
+<button id="btnBack" class="btn" title="Step back">◀</button>
+<button id="btnPlay" class="btn btn-play" title="Play / pause">▶</button>
+<button id="btnFwd" class="btn" title="Step forward">▶</button>
+<button id="btnNextChapter" class="btn" title="Next chapter">▶|</button>
+<div id="dots" class="dots"></div>
+</div>
+<div id="sources" class="sources"></div>
+</div>
+</main>
+<noscript><p style="padding:1em">This visualization needs JavaScript.</p></noscript>
+<script src="app/app.js"></script>
+</body>
+</html>
